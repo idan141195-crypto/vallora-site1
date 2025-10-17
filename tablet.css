@@ -1,0 +1,128 @@
+/* ===== RESET ===== */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #000;
+  background-image: url('assets/background.jpg');
+  background-size: auto 200%;      /* makes background twice as tall */
+  background-position: center top; /* aligns image at top */
+  background-repeat: no-repeat;
+  color: #fff;
+  padding-top: 90px;               /* space for navbar */
+  overflow-x: hidden;
+}
+
+/* ===== HEADER / NAVBAR ===== */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(10px);
+  border: none;
+  box-shadow: none;
+}
+
+.navbar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 20px 80px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: #eaeaea;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #b18cff;
+}
+
+/* ===== HERO SECTION ===== */
+.hero-content {
+  position: relative;
+  width: 100%;
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;  /* stay at top */
+  align-items: flex-start;      /* stay at left */
+  padding-left: -5cm;            /* very close to left edge */
+  padding-top: -20cm;            /* negative to move upward */
+  transform: translateY(-8cm); /* move up by 10 cm */
+}
+.hero-logo {
+  width: 900px; /* keep same size */
+  position: relative;
+  left: -6.5cm; /* moves logo 5 cm to the left */
+  top: 6cm; /* moves logo 5 cm down */
+  filter: drop-shadow(0 0 40px rgba(150, 80, 255, 0.7));
+  transition: all 0.3s ease-in-out;
+}
+
+
+
+/* Motto directly under logo */
+.motto {
+  margin-top: -2.5cm;            /* pushes motto maximum down under logo */
+  margin-left: -6cm;              /* ✅ moves the line 2 cm to the right */
+  font-size: 4rem;               /* twice the previous 2.4rem */
+  font-weight: 300;
+  color: #ffffff;                /* pure white text */
+  text-shadow: 0 0 25px rgba(255, 255, 255, 0.4);
+  letter-spacing: 5px;
+  animation: fadeIn 1.2s ease-in-out;
+  text-align: left;
+}
+
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== FOOTER ===== */
+footer {
+  position: fixed;              /* stays at the bottom of the screen */
+  bottom: 0;                    /* lock it to the bottom edge */
+  left: 0;
+  width: 100%;                  /* full width */
+  text-align: center;           /* center text */
+  font-size: 0.85rem;           /* small and neat */
+  color: rgba(255, 255, 255, 0.6); /* soft white text */
+  padding: 8px 0;
+  z-index: 10;                  /* ensures it’s above the background but below main content */
+  background: transparent;      /* or rgba(0,0,0,0.3) if you want subtle contrast */
+}
+
+
+
+
+
+
+
+
+
+
+

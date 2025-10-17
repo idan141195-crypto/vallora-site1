@@ -1,0 +1,258 @@
+/* ===== RESET ===== */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #000;
+  background-image: url('assets/background.jpg');
+  background-size: auto 200%;      /* makes background twice as tall */
+  background-position: center top; /* aligns image at top */
+  background-repeat: no-repeat;
+  color: #fff;
+  padding-top: 90px;               /* space for navbar */
+  overflow-x: hidden;
+}
+/* Motto directly under logo */
+.motto {
+  position: relative;
+  top: 6cm;                /* distance below the logo */
+  left: 1cm;               /* slight shift to the right */
+  font-size: 2rem;         /* large, readable size */
+  font-weight: 300;
+  color: #ffffff;          /* pure white */
+  text-shadow: 0 0 25px rgba(255, 255, 255, 0.4);
+  letter-spacing: 4px;
+  text-align: left;
+  animation: fadeIn 1.2s ease-in-out;
+}
+/* ===== HEADER / NAVBAR ===== */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(10px);
+  border: none;
+  box-shadow: none;
+}
+
+.navbar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 20px 80px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: #eaeaea;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #b18cff;
+}
+
+/* ===== HERO SECTION ===== */
+.hero-content {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding-left: 1cm;   /* less horizontal padding */
+  padding-top: 2cm;    /* move logo closer to top */
+}
+
+.hero-logo {
+  width: 6000px; /* twice as big visually */
+  max-width: none;
+  transform: scale(2.6); /* additional visual boost */
+  transform-origin: top left;
+  position: relative;
+  top: -5cm;     /* moves it 5 cm upward */
+  left: -2cm;    /* moves it 2 cm to the left */
+  filter: drop-shadow(0 0 70px rgba(150, 80, 255, 0.9));
+  transition: all 0.3s ease-in-out;
+  object-fit: contain;
+}
+<section class="vision-text">
+  <p>
+    Just a few decades ago, we worried less. Life felt simpler technology was a tool, not a force.
+    Today, it moves without boundaries, and every second we are more exposed, more vulnerable.
+    Technology now shapes what we see, what we believe, and even what we trust.
+    Somewhere along the way, the meaning of truth started to fade.
+    Vallora exists to bring it back to protect the vulnerable, support everyday lives, and restore confidence in what’s real.
+    Protection shouldn’t be a privilege, and trust shouldn’t be an illusion.
+    <strong>Rebuilding trust in the digital age.</strong>
+  </p>
+</section>
+
+
+
+
+
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== FOOTER ===== */
+footer {
+  position: fixed;              /* stays at the bottom of the screen */
+  bottom: 0;                    /* lock it to the bottom edge */
+  left: 0;
+  width: 100%;                  /* full width */
+  text-align: center;           /* center text */
+  font-size: 0.85rem;           /* small and neat */
+  color: rgba(255, 255, 255, 0.6); /* soft white text */
+  padding: 8px 0;
+  z-index: 10;                  /* ensures it’s above the background but below main content */
+  background: transparent;      /* or rgba(0,0,0,0.3) if you want subtle contrast */
+
+}
+
+.vision-text {
+  position: relative;
+  top: -16cm;                /* moves the block 5 cm upward */
+  left: 2cm;                /* pushes text toward the left side */
+  max-width: 700px;         /* keeps it readable */
+  text-align: left;
+  font-size: 1.3rem;
+  line-height: 1.7;
+  color: #eaeaea;
+  letter-spacing: 0.3px;
+  font-weight: 300;
+  text-shadow: 0 0 12px rgba(150, 80, 255, 0.25);
+}
+
+.vision-text strong {
+  display: block;
+  margin-top: 1rem;
+  font-weight: 500;
+  color: #b18cff;
+  text-shadow: 0 0 20px rgba(150, 80, 255, 0.4);
+}
+
+/* CONTACT PAGE */
+.contact-page {
+  background: url('assets/background_contact.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: #ffffff;
+  font-family: 'Helvetica Neue', sans-serif;
+  min-height: 150vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contact-hero {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.5); /* subtle overlay for readability */
+  padding: 60px;
+  border-radius: 14px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+}
+
+.contact-content h1 {
+  font-size: 1rem;
+  margin-bottom: 22px;
+  text-shadow: 0 0 20px rgba(50, 50, 50, 0.4);
+}
+
+.contact-content p {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+.contact-info a {
+  color:  #7400EA;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+/* 🌍 CONTACT PAGE WITH LOGO OVERLAY */
+.contact-page {
+  background: url('assets/background_contact.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: #ffffff;
+  font-family: 'Helvetica Neue', sans-serif;
+  min-height: 125vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  position: relative;
+  padding-top: 100px;
+}
+
+.logo-overlay {
+  position: absolute;
+  top: 35%;              /* 👈 move logo up or down from top here */
+  left: 42%;             /* center horizontally */
+  transform: translateX(-50%);
+  z-index: 5;
+}
+
+.hero-logo {
+  width: 220px;
+  filter: drop-shadow(0 0 30px rgba(150, 80, 255, 0.5));
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+/* ⚫ Dual-layered, taller dark blur behind contact text */
+.contact-blur {
+  position: absolute;
+  top: 68%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 650px;
+  height: 400px;
+  background:
+    radial-gradient(
+      ellipse at center,
+      rgba(0, 0, 0, 0.95) 0%,   /* dark inner core */
+      rgba(0, 0, 0, 0.7) 40%,
+      rgba(0, 0, 0, 0) 100%
+    ),
+    radial-gradient(
+      ellipse at center,
+      rgba(0, 0, 0, 0.4) 0%,    /* outer glow layer */
+      rgba(0, 0, 0, 0.2) 60%,
+      rgba(0, 0, 0, 0) 100%
+    );
+  background-blend-mode: normal;
+  filter: blur(120px);           /* much smoother diffusion */
+  z-index: 1;
+  pointer-events: none;
+}
+
+
+
+
+
